@@ -1,0 +1,11 @@
+cluster_kmeans,cohort_persona,name,album,release_year,popularity,energy,danceability,liveness
+0,Cohort 0 — High-Energy / Live & Loud Catalog,Loving Cup,Exile On Main Street (Deluxe Version),1972,50,0.843,0.471,0.773
+0,Cohort 0 — High-Energy / Live & Loud Catalog,The Last Time - Mono Version,Out Of Our Heads,1965,50,0.92,0.327,0.774
+0,Cohort 0 — High-Energy / Live & Loud Catalog,Sway - 2009 Mix,Sticky Fingers (Remastered),1971,46,0.895,0.33,0.408
+0,Cohort 0 — High-Energy / Live & Loud Catalog,Streets Of Love - Remastered 2009,A Bigger Bang (2009 Re-Mastered),2005,45,0.603,0.434,0.653
+0,Cohort 0 — High-Energy / Live & Loud Catalog,Mixed Emotions,Steel Wheels (Remastered 2009),1989,45,0.956,0.493,0.83
+1,Cohort 1 — Danceable / Studio & Groove Catalog,"Paint It, Black",Aftermath,1966,80,0.795,0.464,0.399
+1,Cohort 1 — Danceable / Studio & Groove Catalog,Start Me Up - Remastered 2009,Tattoo You (2009 Re-Mastered),1981,76,0.932,0.631,0.0918
+1,Cohort 1 — Danceable / Studio & Groove Catalog,Gimme Shelter,Let It Bleed,1969,76,0.63,0.634,0.17
+1,Cohort 1 — Danceable / Studio & Groove Catalog,(I Can't Get No) Satisfaction - Mono Version,Out Of Our Heads,1965,76,0.863,0.723,0.128
+1,Cohort 1 — Danceable / Studio & Groove Catalog,Sympathy For The Devil - 50th Anniversary Edition,Beggars Banquet (50th Anniversary Edition),1968,73,0.668,0.702,0.0588

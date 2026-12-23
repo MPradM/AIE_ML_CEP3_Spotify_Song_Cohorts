@@ -1,0 +1,41 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter / IDE metadata
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Original / reference draft files (do not track)
+notebooks/AIE_ML03_Spotify Cohorts of Songs(o).ipynb
+src/01_data_prep(o).py
+
+# Raw & large tabular artifacts (keep folder anchors via .gitkeep)
+data/raw/*.csv
+data/raw/*.xlsx
+data/interim/*.json
+data/processed/*.csv
+*.parquet
+!data/processed/.gitkeep
+
+# Heavy serialized models / checkpoints
+models/*.h5
+models/*.keras
+models/*.pt
+models/*.pth
+models/*.joblib
+models/*.pkl
+!models/.gitkeep
+
+# Optional: uncomment if you prefer not to track generated plots/tables
+# outputs/figures/*.png
+# outputs/tables/*.csv
